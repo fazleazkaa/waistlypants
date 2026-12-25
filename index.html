@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waistlypants | Celana yang Pas di Pinggang</title>
+<meta name="description" content="Waistlypants menjual celana chino, jeans, dan kulot yang pas di pinggang. Cek ukuranmu dan pesan lewat WhatsApp.">
+<link rel="canonical" href="https://waistlypants.my.id/">
+<meta property="og:title" content="Waistlypants | Celana yang Pas di Pinggang">
+<meta property="og:description" content="Cek ukuranmu dan pesan celana lewat WhatsApp.">
+<meta property="og:url" content="https://waistlypants.my.id/">
+<style>
+:root{--arang:#24302f;--gading:#faf8f4;--pasir:#eee8de;--zaitun:#4f5d4a;--abu:#6b6b66}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Helvetica,Arial,sans-serif;background:var(--gading);color:var(--arang);line-height:1.6}
+header,section,footer{padding:64px max(24px,calc((100% - 1040px)/2))}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:24px;padding-bottom:24px;border-bottom:1px solid var(--pasir)}
+header strong{font-size:1.6rem;font-weight:400;color:var(--zaitun)}
+nav{display:flex;flex-wrap:wrap;gap:32px}
+nav a{color:var(--arang);text-decoration:none}
+nav a:hover{color:var(--zaitun);text-decoration:underline}
+.hero{background:var(--pasir);text-align:center;padding-top:112px;padding-bottom:112px}
+h1,h2,h3{font-weight:300;color:var(--zaitun)}
+h1{font-size:clamp(2.4rem,7vw,4.5rem);line-height:1.2;max-width:15ch;margin:0 auto 24px}
+h2{font-size:2rem;margin-bottom:24px}
+p{color:var(--abu)}
+.tombol{display:inline-block;background:var(--zaitun);color:#fff;border:1px solid var(--zaitun);padding:12px 32px;margin:20px 6px 0;text-decoration:none}
+.garis{background:transparent;color:var(--zaitun)}
+.produk{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.item{background:#fff;border:1px solid var(--pasir);padding:28px}
+.item .tombol{margin-left:0}
+input{font:inherit;padding:10px;width:160px;border:1px solid var(--zaitun)}
+#hasil{margin-top:12px}
+footer{background:var(--arang);text-align:center;padding-top:32px;padding-bottom:32px}
+footer p{color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <strong>Waistlypants</strong>
+  <nav><a href="#kategori">Kategori</a><a href="#koleksi">Koleksi</a><a href="#blog">Blog</a><a href="#kontak">Kontak</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Celana yang pas di pinggangmu</h1>
+    <p>Chino, jeans, dan kulot untuk sekolah, kerja, dan jalan santai.</p>
+    <a class="tombol" href="#koleksi">Lihat koleksi</a><a class="tombol garis" href="#kontak">Hubungi kami</a>
+  </section>
+
+  <section id="kategori">
+    <h2>Belanja berdasarkan kategori</h2>
+    <div class="produk">
+      <div class="item"><h3>Chino</h3><p>Rapi untuk sekolah dan kerja.</p></div>
+      <div class="item"><h3>Jeans</h3><p>Santai dan tahan lama.</p></div>
+      <div class="item"><h3>Kulot</h3><p>Longgar dan adem.</p></div>
+    </div>
+  </section>
+
+  <section id="koleksi">
+    <h2>Koleksi celana</h2>
+    <div class="produk">
+      <article class="item"><h3>Chino Slim</h3><p>Katun stretch, rapi untuk sehari-hari.</p><p><b>Rp149.000</b></p><a class="tombol" data-produk="Chino Slim">Pesan</a></article>
+      <article class="item"><h3>Jeans Straight</h3><p>Denim tebal dengan potongan lurus.</p><p><b>Rp189.000</b></p><a class="tombol" data-produk="Jeans Straight">Pesan</a></article>
+      <article class="item"><h3>Kulot Highwaist</h3><p>Longgar, adem, dan jatuhnya bagus.</p><p><b>Rp129.000</b></p><a class="tombol" data-produk="Kulot Highwaist">Pesan</a></article>
+    </div>
+  </section>
+
+  <section id="ukuran">
+    <h2>Cek ukuranmu</h2>
+    <p><label for="lingkar">Lingkar pinggang (cm)</label></p>
+    <input id="lingkar" type="number" min="50" max="130" placeholder="contoh: 74">
+    <p id="hasil" aria-live="polite"></p>
+  </section>
+
+  <section id="blog">
+    <h2>Blog</h2>
+    <div class="produk">
+      <article class="item"><h3>Cara mengukur lingkar pinggang</h3><p>Lingkarkan pita ukur di bagian pinggang tempat celana biasa dipakai. Jangan menahan napas atau menarik pita terlalu kencang.</p></article>
+      <article class="item"><h3>Merawat jeans agar awet</h3><p>Balik bagian dalam ke luar, cuci dengan air dingin, lalu jemur di tempat teduh.</p></article>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Hubungi kami</h2>
+    <p>Tanya stok atau ukuran lewat WhatsApp.</p>
+    <a class="tombol" data-produk="">Chat WhatsApp</a>
+  </section>
+</main>
+<footer>&copy; 2026 Waistlypants</footer>
+<script>
+const NOMOR_WA = "6281234567890"; // ganti dengan nomor WhatsApp kamu
+
+document.querySelectorAll("[data-produk]").forEach(a => {
+  const p = a.dataset.produk;
+  const pesan = p ? "Halo, saya mau pesan " + p : "Halo Waistlypants";
+  a.href = "https://wa.me/" + NOMOR_WA + "?text=" + encodeURIComponent(pesan);
+});
+
+document.getElementById("lingkar").addEventListener("input", e => {
+  const cm = Number(e.target.value);
+  let teks = "";
+  if (cm >= 60 && cm <= 100) {
+    const ukuran = cm <= 70 ? "S" : cm <= 78 ? "M" : cm <= 86 ? "L" : cm <= 94 ? "XL" : "XXL";
+    teks = "Ukuran yang disarankan: " + ukuran;
+  } else if (cm > 100 || (cm >= 10 && cm < 60)) {
+    teks = "Di luar tabel ukuran. Tanyakan lewat WhatsApp.";
+  }
+  document.getElementById("hasil").textContent = teks;
+});
+</script>
+</body>
+</html>
